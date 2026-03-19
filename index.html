@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Computer Science Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Ujwal Kumar</h1>
+        <p class="headline">Computer Science Student @ Thompson Rivers University | Web & App Developer | Interested in Software Engineering &amp; AI</p>
+      </div>
+      <nav class="nav">
+        <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card about">
+      <h2>About</h2>
+      <p>I am a 4th-year Bachelor of Computing Science student at Thompson Rivers University, Kamloops, BC, with a strong foundation in software development, web technologies, and system design.</p>
+      <p>Through my academic journey, I have developed skills in programming, data structures, database systems, networking, and software architecture. I enjoy building practical applications that solve real-world problems and improve user experiences.</p>
+      <p>I am particularly interested in software engineering, web development, and artificial intelligence, and I am actively seeking internship or co-op opportunities to apply my skills in a professional environment.</p>
+      <p><strong>Technical Skills:</strong> Java, JavaScript, HTML, CSS, SQL, Database Design, Networking, Software Architecture, UI/UX Design</p>
+    </section>
+
+    <section id="skills" class="card skills">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Programming & Development</h3>
+          <ul class="tags"><li>Java</li><li>C</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>SQL</li></ul>
+        </div>
+        <div>
+          <h3>Core CS</h3>
+          <ul class="tags"><li>Data Structures</li><li>Algorithms</li><li>OOP</li><li>Database Systems</li><li>Computer Networks</li></ul>
+        </div>
+        <div>
+          <h3>Web & Design</h3>
+          <ul class="tags"><li>Responsive Design</li><li>UI/UX</li><li>HCI</li></ul>
+        </div>
+        <div>
+          <h3>Tools & Concepts</h3>
+          <ul class="tags"><li>Git / GitHub</li><li>Arduino</li><li>REST APIs</li><li>System Design Basics</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="card projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-media" aria-hidden="true">
+            <svg width="100%" height="120" viewBox="0 0 600 120" preserveAspectRatio="none"><rect width="600" height="120" fill="#E6F0FF"></rect></svg>
+          </div>
+          <div class="project-body">
+            <h3>Smart Home Dashboard</h3>
+            <p>Inclusive smart home dashboard focused on accessibility and real-time device interaction. Integrated with Arduino sensors and built with accessibility-first UI.</p>
+            <p class="meta"><strong>Tech:</strong> HTML, CSS, JavaScript, Arduino, UI/UX</p>
+            <div class="project-actions"><button data-project="smart-home" class="btn btn-primary">View details</button></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media" aria-hidden="true">
+            <svg width="100%" height="120" viewBox="0 0 600 120" preserveAspectRatio="none"><rect width="600" height="120" fill="#FFF3E6"></rect></svg>
+          </div>
+          <div class="project-body">
+            <h3>Food Delivery Website</h3>
+            <p>Full-stack food delivery web app with responsive UI for browsing menus, placing orders, and mobile-friendly design. Backend options: Node.js / Firebase (add details based on your implementation).</p>
+            <p class="meta"><strong>Tech:</strong> HTML, CSS, JavaScript, (Node.js / Firebase)</p>
+            <div class="project-actions"><button data-project="food-delivery" class="btn btn-primary">View details</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="card education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Computing Science</strong><br>Thompson Rivers University (TRU), Kamloops, BC<br>2022 — Present</p>
+      <p><em>Relevant coursework:</em> Data Structures & Algorithms, Software Architecture, Database Systems, Computer Networks, HCI, Web & Mobile Development, AI (ongoing)</p>
+    </section>
+
+    <section id="contact" class="card contact">
+      <h2>Contact</h2>
+      <p>Add your email, LinkedIn and GitHub links below.</p>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <button id="copy-email" class="link-like">ujwalkumar2003@gmail.com</button></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ujwal-kumar-263170249" target="_blank" rel="noopener">www.linkedin.com/in/ujwal-kumar-263170249</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Project modal -->
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
